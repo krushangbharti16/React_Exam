@@ -1,0 +1,7 @@
+body {
+  background-color: #acdffc;
+}
+
+.navbar .nav-link.active {
+  font-weight: 500;
+}

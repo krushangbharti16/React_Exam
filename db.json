@@ -1,0 +1,20 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Paneer Butter Masala",
+      "ingredients": "Paneer, Butter, Tomato",
+      "instructions": "Cook properly...",
+      "category": "Indian",
+      "image": "https://via.placeholder.com/300",
+      "date": "2026-03-22"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "1234"
+    }
+  ]
+}
